@@ -221,6 +221,7 @@ Long list of geospatial analysis tools. Geospatial analysis, or just spatial ana
 * [VectorAtlas](https://vectoratlas.menelabs.com/) - Free, 80KB SVG world map with one path per country, id-keyed by ISO 3166-1 alpha-2 code, ready for choropleths.
 * [vue-azure-maps](https://github.com/rickyruiz/vue-azure-maps) - Integrate Azure Maps in your Vue application.
 * [Wrld.js](https://github.com/wrld3d/wrld.js/) - Animated 3D city maps based on Leaflet.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Web Map Server
 
